@@ -56,9 +56,13 @@ const Community = () => {
             ))}
           </div>
 
-          <button className="bg-secondary text-white px-8 py-3 rounded-full font-semibold flex items-center gap-2 hover:bg-[#0a4355] transition">
-            Join the community <ArrowRight size={18} />
-          </button>
+         <a
+  href="#waitlist"
+  className="inline-flex items-center gap-2 bg-secondary text-white px-6 py-3 rounded-full font-semibold hover:bg-[#0a4355] transition"
+>
+  Join Waitlist
+  <ArrowRight size={18} />
+</a>
         </div>
 
         {/* Right: Mockup Card */}

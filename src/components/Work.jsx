@@ -81,7 +81,7 @@ const Work = () => {
                 "Browse verified lodges near your campus",
                 "Filter properties by budget and location",
                 "Connect directly with agents",
-                "Receive digital receipts and booking records",
+                "Understand the place you're moving into with real student and people reviews",
                 "Request maintenance and support through the platform",
               ].map((item) => (
                 <li
@@ -94,10 +94,13 @@ const Work = () => {
               ))}
             </ul>
 
-            <button className="bg-secondary hover:bg-[#0a4355] text-white px-8 py-4 rounded-full flex items-center gap-2 transition-all duration-300">
-              Explore Available Lodges
-              <span>↗</span>
-            </button>
+<a
+  href="#waitlist"
+  className="inline-flex items-center gap-2 bg-secondary hover:bg-[#0a4355] text-white px-5 py-3 rounded-full transition-all duration-300"
+>
+  Join Waitlist
+  <span>↗</span>
+</a>
           </div>
 
           {/* Right Content */}
