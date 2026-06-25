@@ -19,6 +19,7 @@ const Navbar = () => {
         <a href="#how-it-works" className="hover:text-indigo-900">How it works</a>
         <a href="#community" className="hover:text-indigo-900">Community</a>
         <a href="#agents" className="hover:text-indigo-900">For Agents</a>
+        <a href="#marketplace" className="hover:text-indigo-900">Marketplace</a>
         <a href="#waitlist" className="hover:text-indigo-900">Waitlist</a>
       </div>
 

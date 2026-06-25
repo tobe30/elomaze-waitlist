@@ -6,6 +6,7 @@ import Community from "./components/Community";
 import WaitList from "./components/WaitList";
 import Footer from "./components/Footer";
 import Agents from "./components/Agents";
+import Marketplace from "./components/Marketplace";
 
 const App = () => {
   return (
@@ -17,6 +18,7 @@ const App = () => {
       <Work />
       <Community />
       <Agents/>
+      <Marketplace/>
       <WaitList />
       <Footer />
     </>
